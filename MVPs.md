@@ -1,6 +1,7 @@
-* Render/animate game and moving pieces, including background, Cupid, and oranges. (1 day)
-* User controls: arrows to move Cupid (1 day)
-  * including gravity and velocity 
-* Catching orange logic (.5 days)
-* Shooting arrow logic (.5 days)
-* Game over logic (.5 days)
+* Render/animate game and cupid (2 days)
+  * move cupid side to side with arrow keys; 
+  * gravity pulls cupid down, up key moves him up;
+* Oranges falling & catching orange logic (1 day)
+* Clouds moving across from left to right & 'killing' cupid on touch (1 day) 
+* Shooting arrow logic (1 day)
+* Game over, restart, score count logic (1 day)
